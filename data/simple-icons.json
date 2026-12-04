@@ -6480,6 +6480,11 @@
 		"guidelines": "https://www.glassdoor.com/about/newsroom"
 	},
 	{
+		"title": "Glaze",
+		"hex": "000000",
+		"source": "https://glaze.app"
+	},
+	{
 		"title": "Gleam",
 		"hex": "FFAFF3",
 		"source": "https://gleam.run",
